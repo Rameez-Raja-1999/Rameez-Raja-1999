@@ -5,7 +5,7 @@
 -----
 
 ### 👨‍💻 About Me
-* 🚀 Aspiring AI Engineer | Python web Developer 
+* 🚀 Aspiring Platform Engineer | Python web Developer 
 * 🌱 I’m currently learning **React.js & Next.js**
 * 💻 I love building **creative UI components**
 * 📫 Reach me at: **[rraza9911@gmail.com](mailto:your-email@gmail.com)**
