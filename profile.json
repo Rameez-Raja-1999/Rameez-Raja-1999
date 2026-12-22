@@ -1,0 +1,18 @@
+{
+  "name": "Rameez Raja",
+  "username": "Rameez-Raja-1999",
+  "role": "Full Stack Developer • MERN Stack",
+  "location": "New Delhi, India",
+  "education": "B.Tech CSE (2026) • Jamia Hamdard University",
+  "about": "Building responsive interfaces, clean JavaScript applications and maintainable web experiences. Open to frontend and MERN development opportunities.",
+  "skills": {"Frontend": ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS", "Bootstrap", "Vite"], "Backend": ["Node.js", "Express.js", "REST APIs"], "Databases": ["MongoDB", "MySQL"], "Learning": ["Next.js", "Python web development"]},
+  "links": {"Portfolio": "https://rameez-raja-live-portfolio-p8j7i59re-rameez-raja-s-projects.vercel.app/", "LinkedIn": "https://linkedin.com/in/rameez-raja-088380230", "LeetCode": "https://leetcode.com/u/Rameez_raza123/", "Email": "mailto:rraza9911@gmail.com"},
+  "projects": [
+    ["Food-Delivery-App", "Responsive React food delivery interface built with Tailwind CSS and JavaScript."],
+    ["Spotify-UI-Clone", "Responsive music-inspired interface built with HTML and CSS."],
+    ["Responsive-Portfolio-Using-HTML-CSS-JS", "Responsive developer portfolio built with HTML, CSS and JavaScript."],
+    ["Todo-App", "Task management project."],
+    ["Random-RGB-Color-Generator", "Interactive JavaScript RGB colour generator."]
+  ],
+  "highlight": "Best Performer Certificate — Web Development Bootcamp 2025, GfG Campus Body, Jamia Hamdard University."
+}
