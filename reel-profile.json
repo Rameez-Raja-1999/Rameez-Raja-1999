@@ -12,10 +12,10 @@
   "about": "B.Tech CSE (2026), Jamia Hamdard University, New Delhi. I build responsive interfaces and maintainable JavaScript applications. Best Performer, Web Development Bootcamp 2025.",
   "now": "Building frontend projects and growing my MERN stack skills.",
   "links": [
-    {"kind": "website", "label": "Portfolio", "handle": "View my work", "url": "https://rameez-raja-live-portfolio-p8j7i59re-rameez-raja-s-projects.vercel.app/"},
+    {"kind": "website", "label": "Portfolio", "handle": "View my work", "url": "https://rameez-raja-live-portfolio.vercel.app/"},
     {"kind": "linkedin", "label": "LinkedIn", "handle": "Rameez Raja", "url": "https://linkedin.com/in/rameez-raja-088380230"},
     {"kind": "leetcode", "label": "LeetCode", "handle": "Rameez_raza123", "url": "https://leetcode.com/u/Rameez_raza123/"},
-    {"kind": "email", "label": "Email", "handle": "Say hello", "url": "mailto:rraza9911@gmail.com"}
+    {"kind": "email", "label": "Email", "handle": "Say hello", "url": "https://mail.google.com/mail/?view=cm&fs=1&to=rraza9911%40gmail.com"}
   ],
   "work_subtitle": "Selected projects",
   "projects": [
