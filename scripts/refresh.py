@@ -37,9 +37,20 @@ def get(url,accept):
     with urllib.request.urlopen(request,timeout=45) as response:
         return response.read().decode()
 def main():
-    parser=Calendar()
-    parser.feed(get(f'https://github.com/{USERNAME}','text/html'))
-    counts=parser.counts()
+    # The profile page may lazy-load its contribution calendar. Fetch the
+    # public calendar fragment directly, then try the overview as a fallback.
+    errors=[]
+    for url in (f'https://github.com/users/{USERNAME}/contributions',
+                f'https://github.com/{USERNAME}'):
+        parser=Calendar()
+        try:
+            parser.feed(get(url,'text/html'))
+            counts=parser.counts()
+            break
+        except (ValueError, OSError) as exc:
+            errors.append(f'{url}: {len(parser.dates)} calendar cells; {exc}')
+    else:
+        raise ValueError('Could not retrieve a complete public calendar: '+ '; '.join(errors))
     user=json.loads(get(f'https://api.github.com/users/{USERNAME}','application/vnd.github+json'))
     if user.get('login','').lower()!=USERNAME.lower(): raise ValueError('Unexpected user')
     snapshot={'source':'Public GitHub contribution calendar, refreshed '+dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d UTC'),'repos':user['public_repos'],'followers':user['followers'],'following':user['following'],'days':counts}
