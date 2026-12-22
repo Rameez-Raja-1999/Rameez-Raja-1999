@@ -1,12 +1,16 @@
 name: Refresh Profile Alive
 on:
   schedule:
-    - cron: '35 2 * * *' # 08:05 IST, daily (GitHub may queue scheduled jobs)
+    - cron: '35 2 * * *' # 08:05 IST, daily
   workflow_dispatch:
   push:
     paths:
-      - 'scripts/**'
-      - 'profile.json'
+      - 'scripts/refresh.py'
+      - 'scripts/render_reel.py'
+      - 'scripts/city.py'
+      - 'scripts/fish.py'
+      - 'scripts/test_reel.py'
+      - 'reel-profile.json'
       - '.github/workflows/profile-alive.yml'
 permissions:
   contents: write
@@ -20,19 +24,19 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch public activity and render assets
+      - name: Fetch public activity and render approved original design
         run: |
           python3 scripts/refresh.py
-          python3 scripts/render.py
-          python3 scripts/test_profile.py
-      - name: Commit generated output only
+          python3 scripts/render_reel.py
+          python3 scripts/test_reel.py
+      - name: Commit generated profile activity only
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/snapshot.json assets/banner.svg assets/stack.svg assets/stats.svg assets/city.svg assets/fish.svg Rameez-Profile-Preview.html
+          git add assets/snapshot.json profile/city-3d.svg profile/fish.svg
           if git diff --cached --quiet; then
             echo 'No changes'
           else
-            git commit -m 'chore: refresh public profile activity'
+            git commit -m 'chore: refresh original profile activity'
             git push
           fi
