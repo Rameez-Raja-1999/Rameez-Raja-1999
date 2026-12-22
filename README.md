@@ -1,60 +1,49 @@
-<h1 align="center">Hi 👋 I'm Rameez Raja </h1>
+<div align="center">
 
-<h3 align="center"> Full Stack Developer (MERN) | JavaScript Enthusiast</h3>
+![Rameez Raja — Full Stack Developer](assets/banner.svg)
 
------
+[Portfolio](https://rameez-raja-live-portfolio-p8j7i59re-rameez-raja-s-projects.vercel.app/) · [LinkedIn](https://linkedin.com/in/rameez-raja-088380230) · [LeetCode](https://leetcode.com/u/Rameez_raza123/) · [Email](mailto:rraza9911@gmail.com)
 
-### 👨‍💻 About Me
-* 🚀 Aspiring Platform Engineer | Python web Developer 
-* 🌱 I’m currently learning **React.js & Next.js**
-* 💻 I love building **creative UI components**
-* 📫 Reach me at: **[rraza9911@gmail.com](mailto:your-email@gmail.com)**
-* ⚡ Fun fact: I love turning ideas into code
+</div>
 
-----
+## About me
 
-### **Frontend**
-<p><img height="28" src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,tailwind,react,vite"/></p>
+I'm Rameez Raja, a MERN stack developer from New Delhi, India. I enjoy building responsive interfaces and maintainable JavaScript applications.
 
+- B.Tech CSE (2026), Jamia Hamdard University
+- Open to frontend and MERN stack development opportunities
+- Exploring Next.js and Python web development
 
-### **Backend**
-<img height="30" src="https://skillicons.dev/icons?i=nodejs,express"/> &nbsp;<img height="30" src="https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<!-- <p><img height="30" src="https://skillicons.dev/icons?i=nodejs,express"/> &nbsp;<span>REST APIs</span></pre></p> -->
+## Tech stack
 
+![My technology stack](assets/stack.svg)
 
-### **Databases**
-<p><img height="30" src="https://skillicons.dev/icons?i=mysql,mongodb"/></p>
+**Frontend:** HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Bootstrap, Vite  
+**Backend:** Node.js, Express.js, REST APIs  
+**Databases:** MongoDB, MySQL
 
+## Featured projects
 
-### **CMS**
-<p><img height="29" src="https://skillicons.dev/icons?i=wordpress"/></p>
+| Project | Description |
+| --- | --- |
+| [Food Delivery App](https://github.com/Rameez-Raja-1999/Food-Delivery-App) | Responsive React and Tailwind CSS food delivery UI |
+| [Spotify UI Clone](https://github.com/Rameez-Raja-1999/Spotify-UI-Clone) | Responsive HTML and CSS music interface |
+| [Portfolio](https://github.com/Rameez-Raja-1999/Responsive-Portfolio-Using-HTML-CSS-JS) | Responsive HTML, CSS and JavaScript portfolio |
+| [Todo App](https://github.com/Rameez-Raja-1999/Todo-App) | Task management project |
+| [RGB Color Generator](https://github.com/Rameez-Raja-1999/Random-RGB-Color-Generator) | Interactive JavaScript colour generator |
 
+## GitHub activity
 
-### **Programming Languages**
-<p><img height="28" src="https://skillicons.dev/icons?i=js,c,java,python"/></p>
+![GitHub public activity statistics](assets/stats.svg)
 
+![Isometric contribution city — buildings represent active days](assets/city.svg)
 
-###  **Tools**
-<p align="left">
-<span><img height="30" src="https://skillicons.dev/icons?i=git,github,vscode,bash,postman"/>
-<img height="30" src="https://img.icons8.com/color/48/microsoft-office-2019.png"/></span>
-</p>
+![Animated fish eats only zero-contribution days; active cells stay intact](assets/fish.svg)
 
+The city and fish are generated from my public contribution calendar and refreshed daily.
 
-----
+## Highlight
 
-###  GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=Rameez-Raja-1999\&theme=tokyonight)
+Best Performer Certificate — Web Development Bootcamp 2025, GfG Campus Body, Jamia Hamdard University.
 
-----
-
-# 🏅 Highlights
-Received a best performer certificate in Web Development Bootcamp 2025 Recognized for outstanding performance in the Web Development Bootcamp organized by GfG Campus Body, Jamia Hamdard University.
-
-
-
-
-
-
-
-
+<sub>Inspired by <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile">GitHub Profile, Alive</a> by Yadavbalbir.</sub>

@@ -1,0 +1,38 @@
+name: Refresh Profile Alive
+on:
+  schedule:
+    - cron: '35 2 * * *' # 08:05 IST, daily (GitHub may queue scheduled jobs)
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - 'profile.json'
+      - '.github/workflows/profile-alive.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-alive-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'Rameez-Raja-1999/Rameez-Raja-1999' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public activity and render assets
+        run: |
+          python3 scripts/refresh.py
+          python3 scripts/render.py
+          python3 scripts/test_profile.py
+      - name: Commit generated output only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/snapshot.json assets/banner.svg assets/stack.svg assets/stats.svg assets/city.svg assets/fish.svg Rameez-Profile-Preview.html
+          if git diff --cached --quiet; then
+            echo 'No changes'
+          else
+            git commit -m 'chore: refresh public profile activity'
+            git push
+          fi
