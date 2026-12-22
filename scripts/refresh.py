@@ -12,17 +12,17 @@ class Calendar(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='td' and 'ContributionCalendar-day' in a.get('class','').split() and a.get('data-date'):
-            self.dates[a['data-date']]=a.get('aria-labelledby')
-        if tag=='tool-tip' and a.get('id'):
-            self.tip=a['id']; self.tips[self.tip]=''
+            self.dates[a['data-date']]=(a.get('aria-labelledby'),a.get('id'))
+        if tag=='tool-tip' and (a.get('for') or a.get('id')):
+            self.tip=a.get('for') or a.get('id'); self.tips[self.tip]=''
     def handle_endtag(self,tag):
         if tag=='tool-tip': self.tip=None
     def handle_data(self,data):
         if self.tip: self.tips[self.tip]+=data
     def counts(self):
         result={}
-        for date,tip in sorted(self.dates.items()):
-            label=' '.join(self.tips.get(tip,'').split())
+        for date,(tip,cell_id) in sorted(self.dates.items()):
+            label=' '.join((self.tips.get(cell_id) or self.tips.get(tip) or '').split())
             m=re.match(r'^([\d,]+) contributions?\b',label)
             if label.startswith('No contributions'): count=0
             elif m: count=int(m.group(1).replace(',',''))
