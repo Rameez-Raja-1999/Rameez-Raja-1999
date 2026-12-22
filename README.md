@@ -1,49 +1,39 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Rameez Raja. MERN Stack Developer / Frontend Developer / JavaScript.">
+</p>
 
-![Rameez Raja — Full Stack Developer](assets/banner.svg)
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Building responsive web experiences. Clean code. Better user interfaces. Exploring Next.js and Python web development. B.Tech CSE (2026), Jamia Hamdard University, New Delhi. I build responsive interfaces and maintainable JavaScript applications. Best Performer, Web Development Bootcamp 2025. Right now: Building frontend projects and growing my MERN stack skills.">
+</p>
 
-[Portfolio](https://rameez-raja-live-portfolio-p8j7i59re-rameez-raja-s-projects.vercel.app/) · [LinkedIn](https://linkedin.com/in/rameez-raja-088380230) · [LeetCode](https://leetcode.com/u/Rameez_raza123/) · [Email](mailto:rraza9911@gmail.com)
+<p align="center">
+  <a href="https://rameez-raja-live-portfolio-p8j7i59re-rameez-raja-s-projects.vercel.app/"><img src="assets/link-1.svg" width="24%" alt="Portfolio View my work"></a>
+  <a href="https://linkedin.com/in/rameez-raja-088380230"><img src="assets/link-2.svg" width="24%" alt="LinkedIn Rameez Raja"></a>
+  <a href="https://leetcode.com/u/Rameez_raza123/"><img src="assets/link-3.svg" width="24%" alt="LeetCode Rameez_raza123"></a>
+  <a href="mailto:rraza9911@gmail.com"><img src="assets/link-4.svg" width="24%" alt="Email Say hello"></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-## About me
+<p align="center">
+  <a href="https://github.com/Rameez-Raja-1999/Food-Delivery-App"><img src="assets/project-1.svg" width="49%" alt="Food-Delivery-App: Responsive React food delivery UI with Tailwind CSS and JavaScript."></a>
+  <a href="https://github.com/Rameez-Raja-1999/Spotify-UI-Clone"><img src="assets/project-2.svg" width="49%" alt="Spotify-UI-Clone: Responsive music-inspired interface built with HTML and CSS."></a>
+  <a href="https://github.com/Rameez-Raja-1999/Responsive-Portfolio-Using-HTML-CSS-JS"><img src="assets/project-3.svg" width="49%" alt="Responsive-Portfolio-Using-HTML-CSS-JS: Responsive personal portfolio built with HTML, CSS and JavaScript."></a>
+  <a href="https://github.com/Rameez-Raja-1999/Todo-App"><img src="assets/project-4.svg" width="49%" alt="Todo-App: Task management project."></a>
+</p>
 
-I'm Rameez Raja, a MERN stack developer from New Delhi, India. I enjoy building responsive interfaces and maintainable JavaScript applications.
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: html, css, js, react, tailwind, bootstrap, vite, nodejs, express, mongodb, mysql, git">
+</p>
 
-- B.Tech CSE (2026), Jamia Hamdard University
-- Open to frontend and MERN stack development opportunities
-- Exploring Next.js and Python web development
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Rameez-Raja-1999's last 12 months of contributions as an animated 3D city, one building per day, with active days, peak day, followers, following, public repos, best streak and activity mix. Updated daily.">
+</p>
 
-## Tech stack
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Rameez-Raja-1999's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
 
-![My technology stack](assets/stack.svg)
-
-**Frontend:** HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Bootstrap, Vite  
-**Backend:** Node.js, Express.js, REST APIs  
-**Databases:** MongoDB, MySQL
-
-## Featured projects
-
-| Project | Description |
-| --- | --- |
-| [Food Delivery App](https://github.com/Rameez-Raja-1999/Food-Delivery-App) | Responsive React and Tailwind CSS food delivery UI |
-| [Spotify UI Clone](https://github.com/Rameez-Raja-1999/Spotify-UI-Clone) | Responsive HTML and CSS music interface |
-| [Portfolio](https://github.com/Rameez-Raja-1999/Responsive-Portfolio-Using-HTML-CSS-JS) | Responsive HTML, CSS and JavaScript portfolio |
-| [Todo App](https://github.com/Rameez-Raja-1999/Todo-App) | Task management project |
-| [RGB Color Generator](https://github.com/Rameez-Raja-1999/Random-RGB-Color-Generator) | Interactive JavaScript colour generator |
-
-## GitHub activity
-
-![GitHub public activity statistics](assets/stats.svg)
-
-![Isometric contribution city — buildings represent active days](assets/city.svg)
-
-![Animated fish eats only zero-contribution days; active cells stay intact](assets/fish.svg)
-
-The city and fish are generated from my public contribution calendar and refreshed daily.
-
-## Highlight
-
-Best Performer Certificate — Web Development Bootcamp 2025, GfG Campus Body, Jamia Hamdard University.
-
-<sub>Inspired by <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile">GitHub Profile, Alive</a> by Yadavbalbir.</sub>
+<sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile">GitHub Profile, Alive</a> by Yadavbalbir. Technology icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>.</sub>
