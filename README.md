@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://rameez-raja-live-portfolio.vercel.app/"><img src="assets/link-1.svg" width="24%" alt="Portfolio View my work"></a>
-  <a href="https://linkedin.com/in/rameez-raja-088380230"><img src="assets/link-2.svg" width="24%" alt="LinkedIn Rameez Raja"></a>
+  <a href="https://www.linkedin.com/in/rameez-raja-full-stack-developer/"><img src="assets/link-2.svg" width="24%" alt="LinkedIn Rameez Raja"></a>
   <a href="https://leetcode.com/u/Rameez_raza123/"><img src="assets/link-3.svg" width="24%" alt="LeetCode Rameez_raza123"></a>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rraza9911%40gmail.com"><img src="assets/link-4.svg" width="24%" alt="Email Say hello"></a>
 </p>
